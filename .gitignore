@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# OS / editor
+.DS_Store
+.tmp/
+*.swp
+
+# Generated / cached data (recreated by scripts and MCP tools)
+data/api/
+data/lookups/
+data/subpages/
+
+# Keep top-level doc stubs if present; ignore large local caches only
+# data/gdelt_documentation.* are small and may be committed if desired

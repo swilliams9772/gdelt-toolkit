@@ -1,0 +1,9 @@
+requests==2.32.3
+beautifulsoup4==4.12.3
+lxml==5.2.2
+markdownify==0.13.1
+mcp>=1.0.0
+streamlit>=1.28.0
+plotly>=5.17.0
+pandas>=2.0.0
+

@@ -1,0 +1,13 @@
+{
+  "name": "gdelt",
+  "command": "/Volumes/Samsung990/Downloads/gdelt/.venv/bin/python",
+  "args": [
+    "/Volumes/Samsung990/Downloads/gdelt/mcp/gdelt_server.py"
+  ],
+  "cwd": "/Volumes/Samsung990/Downloads/gdelt",
+  "env": {},
+  "transport": {
+    "type": "stdio"
+  },
+  "timeoutMs": 300000
+}
